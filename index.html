@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web GIS Map Application</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="module" src="https://js.arcgis.com/5.0/"></script>
+</head>
+
+<body>
+    <div id="panel">
+        <h2>Web GIS Control Panel</h2>
+
+        <button id="btnSofia">Go to Sofia</button>
+        <button id="btnPlovdiv">Go to Plovdiv</button>
+        <button id="btnVarna">Go to Varna</button>
+        <button id="resetView">Reset View</button>
+
+        <hr>
+
+        <button id="zoomIn">Zoom In</button>
+        <button id="zoomOut">Zoom Out</button>
+
+        <hr>
+
+        <label for="basemapSelect">Basemap:</label>
+        <select id="basemapSelect">
+            <option value="osm">OpenStreetMap</option>
+            <option value="topo">Topographic</option>
+        </select>
+
+        <hr>
+
+        <input type="text" id="cityInput" placeholder="Enter city name">
+        <button id="searchCity">Search city</button>
+
+        <hr>
+
+        <p id="coordinates">Coordinates: none</p>
+        <p id="status">Status: Ready</p>
+    </div>
+
+    <arcgis-map id="map" center="23.3219,42.6977" zoom="12"></arcgis-map>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
